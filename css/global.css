@@ -22,5 +22,10 @@ img{
 }
 
 .card{
-    max-width: ;
+    max-width: 500px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 30px;
+    padding-right: 30px;
 }
